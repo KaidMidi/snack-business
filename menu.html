@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu Interactif</title>
+<style>
+body { font-family: sans-serif; margin: 0; background: #f8f8f8; padding-bottom: 150px; }
+header { background: #075E54; color: white; padding: 15px; text-align: center; position: sticky; top: 0; }
+.item { background: white; margin: 10px; padding: 10px; display: flex; align-items: center; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+.item img { width: 70px; height: 70px; border-radius: 8px; margin-right: 15px; object-fit: cover; }
+.item-info { flex-grow: 1; }
+.add-btn { background: #25D366; color: white; border: none; width: 40px; height: 40px; border-radius: 50%; font-size: 20px; cursor: pointer; }
+#panier-bar { position: fixed; bottom: 0; background: white; width: 100%; padding: 15px; box-shadow: 0 -5px 15px rgba(0,0,0,0.1); display: none; text-align: center; box-sizing: border-box; }
+.btn-vider { background: #ff4444; color: white; border: none; padding: 5px 10px; border-radius: 5px; margin-bottom: 10px; cursor: pointer; }
+.btn-commander { background: #075E54; color: white; border: none; padding: 15px; width: 100%; border-radius: 30px; font-size: 18px; font-weight: bold; cursor: pointer; }
+</style>
+</head>
+<body>
+
+<header>
+<h2>SNACK EL BARAKA</h2>
+<div id="table-txt">Table: ...</div>
+</header>
+
+<div id="affichage-menu"></div>
+
+<div id="panier-bar">
+<button class="btn-vider" onclick="vider()">🗑 Vider le panier</button>
+
+
+
+<strong>Total : <span id="total-somme">0</span> DH</strong>
+<button class="btn-commander" onclick="envoyer()">🚀 COMMANDER SUR WHATSAPP</button>
+</div>
+
+<script>
+var tel = "212600000000"; // CHANGE TON NUMERO ICI
+var menu = [
+{n: "Tacos Mixte", p: 45, img: ""},
+{n: "Burger Cheese", p: 35, img: ""},
+{n: "Coca-Cola", p: 10, img: ""}
+];
+
+</script>
+
+</body>
+</html>
